@@ -1,0 +1,68 @@
+#slider-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    row-gap: 30px;
+    height: 100vh;
+}
+.frame {
+    overflow: hidden;
+    align-self: center;
+    justify-content: center;
+    width: 800px;
+    height: 500px;
+    border-radius: 10px;
+}
+.slider {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    transition: 1s ease-in-out;
+}
+.slider-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+.top {
+    position: relative;
+        width: 800px;
+}
+.arrow {
+    width: 60px;
+    height: 60px;
+    z-index: 9
+    ;
+}
+.arrow-right {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%) rotate(180deg);
+    background: rgba(240, 255, 255, 0.42);
+    border-radius: 50%;
+}
+.arrow-left {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(240, 255, 255, 0.42);
+    border-radius: 50%;
+}
+.pagination-circle {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+border: 2px solid black;
+}
+.activeSlider {
+    background-color:black ;
+}
+.bottom {
+    display: flex;
+
+    column-gap: 20px;
+}
